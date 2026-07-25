@@ -4,7 +4,6 @@ on:
   push:
     branches:
       - main
-      - claude/index-github-pages-upload-50tlu7
   workflow_dispatch:
 
 permissions:
